@@ -1,0 +1,15 @@
+let frase = "paralelogramo";
+let vocales = ["a", "e, "i", "o", "u"];
+let contador = -;
+function contarVocales() {
+    frase = palabra.tolowercase();
+
+    for (let i = 0; i< frase.lenght, v++) {
+        if (frase[i] === vocales[v]) {
+            contador++;
+        }
+   }
+   return contador;
+}
+console.log("Palabra:", frase)
+console.log("Vocales:", contarvocales(frase))
